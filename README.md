@@ -2,6 +2,8 @@
 
 **A Minecraft adventure mod with four new worlds, twenty bosses and a deep magic system.** Inspired by The Twilight Forest, playable alone or with up to five players.
 
+![The Forsaken Citadel](docs/images/forsaken_citadel.jpg)
+
 | | |
 |---|---|
 | Minecraft | **1.21.1** (Java Edition) |
@@ -19,6 +21,9 @@
 - **77 quests** and 7 semi-bosses across the Overworld, the Nether, the End and the four realms
 - **7 dragons to tame and ride** and 15 new animals
 - A craftable **minimap**, a full-screen map, a boss encyclopedia and an animal journal
+- A **stats screen** that shows your defense, attack, magic and the powers of the armor you wear
+
+![The stats screen](docs/images/stats.jpg)
 
 ## The realms
 
@@ -29,11 +34,18 @@
 | **Sky Islands** | Void | Sky Key |
 | **Fungal Forest** | Pandea | Fungal Key |
 
+| | |
+|---|---|
+| ![Moonlit Realm](docs/images/moonlit.jpg)<br>Moonlit Realm | ![Frozen Underworld](docs/images/frozen.jpg)<br>Frozen Underworld |
+| ![Sky Islands](docs/images/sky.jpg)<br>Sky Islands | ![Fungal Forest](docs/images/fungal.jpg)<br>Fungal Forest |
+
 ## Magic
 
 Craft a staff, learn spells from tomes and put them into three loadouts of four. To raise a spell to the next rank you need practice with it, finished quests, certain bosses, a trial and rare materials.
 
 Moon Bolt · Shadow Step · Lunar Ward · Glacial Lance · Frost Nova · Chain Lightning · Gale Leap · Spore Burst · Life Bloom
+
+![Frost Nova cast by a Sorcerer Supreme](docs/images/spell_supreme.jpg)
 
 ## Installation
 
@@ -54,6 +66,8 @@ Bosses do not appear on Peaceful difficulty.
 
 Each final boss drops a rare material. The first three open the next realm. Always keep one of each, because you need all four, and a Nether Star, to call the Four Witches and Astra.
 
+A full walkthrough is available in Korean: [GUIDE_ko.md](release/GUIDE_ko.md)
+
 ## Controls
 
 All keys can be changed in the game's controls menu.
@@ -68,6 +82,7 @@ All keys can be changed in the game's controls menu.
 | J | Accessories |
 | M | Large map (carry a Veil Map) |
 | Y | Animal journal |
+| U | Your stats |
 | C / X | On a dragon: breath attack / fly down |
 
 ## Status
