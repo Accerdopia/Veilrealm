@@ -70,16 +70,6 @@ All keys can be changed in the game's controls menu.
 | Y | Animal journal |
 | C / X | On a dragon: breath attack / fly down |
 
-## Building from source
-
-Gradle needs Java 17 or newer to start. It uses Java 21 to compile and downloads it if it is missing.
-
-```sh
-./gradlew build
-```
-
-On Windows, use `gradlew.bat build`. The finished mod is in `build/libs`.
-
 ## Status
 
 The mod is in development. The four realms and the last fight are playable from start to finish. Astra does not have a realm of her own yet.
