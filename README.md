@@ -89,5 +89,3 @@ Buildings only appear in newly generated land. Back up your world before you upd
 ## License
 
 All Rights Reserved. Please ask before you reuse the code or the art.
-
-Veilrealms is not affiliated with Mojang, Microsoft or the makers of The Twilight Forest.
