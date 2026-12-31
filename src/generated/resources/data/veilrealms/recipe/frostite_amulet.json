@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","category":"equipment","key":{"G":{"item":"veilrealms:frostite"},"M":{"item":"veilrealms:moonsilver_ingot"},"T":{"tag":"c:strings"}},"pattern":[" T ","T T","MGM"],"result":{"id":"veilrealms:frostite_amulet","count":1}}

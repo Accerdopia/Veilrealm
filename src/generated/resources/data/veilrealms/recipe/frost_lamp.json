@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","category":"building","key":{"M":{"item":"veilrealms:rimestone"},"G":{"item":"veilrealms:frostglow"}},"pattern":["MGM","GMG","MGM"],"result":{"id":"veilrealms:frost_lamp","count":4}}

@@ -1,0 +1,1 @@
+{"parent":"veilrealms:jenivia","criteria":{"done":{"trigger":"minecraft:inventory_changed","conditions":{"items":[{"items":"veilrealms:sky_key"}]}}},"display":{"icon":{"id":"veilrealms:sky_key"},"frame":"task","title":{"translate":"advancements.veilrealms.sky_key.title"},"description":{"translate":"advancements.veilrealms.sky_key.description"}},"requirements":[["done"]]}

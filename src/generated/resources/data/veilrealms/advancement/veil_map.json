@@ -1,0 +1,1 @@
+{"parent":"veilrealms:root","criteria":{"done":{"trigger":"minecraft:inventory_changed","conditions":{"items":[{"items":"veilrealms:veil_map"}]}}},"display":{"icon":{"id":"veilrealms:veil_map"},"frame":"task","title":{"translate":"advancements.veilrealms.veil_map.title"},"description":{"translate":"advancements.veilrealms.veil_map.description"}},"requirements":[["done"]]}

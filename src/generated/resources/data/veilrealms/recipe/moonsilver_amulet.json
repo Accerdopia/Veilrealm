@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","category":"equipment","key":{"G":{"item":"veilrealms:moon_dust"},"M":{"item":"veilrealms:moonsilver_ingot"},"T":{"tag":"c:strings"}},"pattern":[" T ","T T","MGM"],"result":{"id":"veilrealms:moonsilver_amulet","count":1}}

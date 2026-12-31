@@ -1,0 +1,1 @@
+{"placement":{"type":"minecraft:random_spread","salt":663019257,"spacing":11,"separation":5,"exclusion_zone":{"other_set":"minecraft:nether_complexes","chunk_count":5}},"structures":[{"structure":"veilrealms:cinder_pit","weight":1},{"structure":"veilrealms:miner_dugout","weight":1}]}

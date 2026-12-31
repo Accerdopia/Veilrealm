@@ -1,0 +1,1 @@
+{"type":"veilrealms:giant_mushroom","config":{"cap":{"Name":"veilrealms:blightcap"},"gills":{"Name":"veilrealms:cap_gills"},"stem":{"Name":"veilrealms:fungal_stem","Properties":{"axis":"y"}},"shape":"flat","min_height":9,"max_height":26,"spread":0.4}}

@@ -1,0 +1,44 @@
+size 128 128
+part body root 0 15 0 -8 0 0
+box 0 0 -9 -5 -9 18 11 18 0
+part head body 0 -2 -8 8 0 0
+box 72 0 -8 -4 -8 16 9 9 0
+part eye_l head 5 -4 -3 0 0 0
+box 108 47 -2.5 -4 -2.5 5 4 5 0
+part eye_r head -5 -4 -3 0 0 0
+box 104 59 -2.5 -4 -2.5 5 4 5 0
+part sac head 0 4 -4 0 0 0
+box 44 59 -5 -1 -3 10 4 6 0
+part leg0_l root 7.5 17 -7 0 -20 0
+box 76 47 -2 -1 -2 4 7 4 0
+part leg0_r root -7.5 17 -7 0 20 0
+box 92 47 -2 -1 -2 4 7 4 0
+part hand_l leg0_l 0 6 0 0 0 0
+box 52 69 -2.5 0 -5 5 1 6 0
+part hand_r leg0_r 0 6 0 0 0 0
+box 74 69 -2.5 0 -5 5 1 6 0
+part leg1_l root 8.5 16 6 0 -15 0
+box 0 29 -2 -4 -6 6 8 10 0
+part leg1_r root -8.5 16 6 0 15 0
+box 32 29 -4 -4 -6 6 8 10 0
+part shin_l leg1_l 2 4 3 0 0 0
+box 64 29 -2 -1 -9 4 3 10 0
+part shin_r leg1_r -2 4 3 0 0 0
+box 92 29 -2 -1 -9 4 3 10 0
+part foot_l shin_l 0 2 -7 0 0 0
+box 76 59 -3 1 -6 6 1 8 0
+part foot_r shin_r 0 2 -7 0 0 0
+box 0 69 -3 1 -6 6 1 8 0
+part cap0 body -5 -5 3 0 0 -12
+box 120 29 -1 -4 -1 2 4 2 0
+box 44 47 -4 -7 -4 8 3 8 0
+part cap1 body 5 -5 5 0 0 14
+box 112 69 -1 -3 -1 2 3 2 0
+box 28 69 -3 -5 -3 6 2 6 0
+part cap2 body -1 -5 7 -10 0 0
+box 122 0 -0.5 -3 -0.5 1 3 1 0
+box 96 69 -2 -4 -2 4 2 4 0
+part saddle body 0 -5 -2 0 0 0
+box 0 59 -7 -1 -4 14 2 8 0
+box 0 47 -9.5 0 -2 19 9 3 0
+box 0 78 -4 -3 2 8 2 2 0

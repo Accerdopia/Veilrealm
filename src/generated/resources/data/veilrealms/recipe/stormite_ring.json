@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","category":"equipment","key":{"G":{"item":"veilrealms:stormite"},"M":{"item":"veilrealms:moonsilver_ingot"}},"pattern":[" G ","M M"," M "],"result":{"id":"veilrealms:stormite_ring","count":1}}

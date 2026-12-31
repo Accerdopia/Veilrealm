@@ -1,0 +1,28 @@
+size 128 128
+part body root 0 19 0 0 0 0
+box 0 0 -7 -2.5 -11 14 5 22 0
+box 56 27 -4 -4 -7 8 2 14 0
+part head body 0 0 -10 0 0 0
+box 30 61 -5 -2 -4 10 4 5 0
+part lobe_l head 3.5 0 -3.5 0 -8 0
+box 86 61 -1 -1 -6 2 2 6 0
+part lobe_r head -3.5 0 -3.5 0 8 0
+box 102 61 -1 -1 -6 2 2 6 0
+part wing_l body 6.5 0 0 0 0 0
+box 72 0 0 -1.5 -9 11 3 17 0
+part wing_r body -6.5 0 0 0 0 0
+box 0 27 -11 -1.5 -9 11 3 17 0
+part tip_l wing_l 11 0 0 0 0 0
+box 0 47 0 -1 -7 9 2 12 0
+part tip_r wing_r -11 0 0 0 0 0
+box 42 47 -9 -1 -7 9 2 12 0
+part tip2_l tip_l 9 0 0 0 0 0
+box 100 27 0 -0.5 -4 6 1 7 0
+part tip2_r tip_r -9 0 0 0 0 0
+box 60 61 -6 -0.5 -4 6 1 7 0
+part tail body 0 -0.5 10.5 0 0 0
+box 84 47 -1.5 -1 0 3 2 12 0
+part tail2 tail 0 0 11.5 0 0 0
+box 0 61 -1 -0.5 0 2 1 13 0
+part tail3 tail2 0 0 12.5 0 0 0
+box 0 75 -1.5 -1.5 0 3 3 5 0

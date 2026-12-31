@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","category":"misc","key":{"S":{"item":"veilrealms:sporite"},"P":{"item":"minecraft:ender_pearl"},"H":{"item":"veilrealms:rift_core"}},"pattern":[" S "," P "," H "],"result":{"id":"veilrealms:fungal_key","count":1}}

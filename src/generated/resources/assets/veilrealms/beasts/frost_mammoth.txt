@@ -1,0 +1,51 @@
+size 256 128
+part body root 0 0 0 0 0 0
+box 0 0 -11 -11 -15 22 20 30 0
+box 60 77 -8 -14 -13 16 4 14 0
+box 104 0 -11.2 9 -15 0 6 30 0
+box 164 0 11.2 9 -15 0 6 30 0
+box 160 98 -11 9 -15.1 22 6 0 0
+box 204 98 -11 9 15.1 22 6 0 0
+part head body 0 -6 -14 0 0 0
+box 82 50 -7 -8 -11 14 15 12 0
+box 150 77 -5 -12 -9 10 5 9 0
+part ear_l head 7 -4 -4 0 -25 10
+box 60 98 0 -3 -0.5 7 9 1 0
+part ear_r head -7 -4 -4 0 25 -10
+box 76 98 -7 -3 -0.5 7 9 1 0
+part trunk head 0 3 -10 -8 0 0
+box 188 77 -2.5 -2.5 -3 5 9 5 0
+part trunk2 trunk 0 6 -0.5 -12 0 0
+box 0 98 -2 0 -2 4 8 4 0
+part trunk3 trunk2 0 7.5 0 -30 0 0
+box 92 98 -1.5 0 -1.5 3 7 3 0
+part tusk_l head 4.5 5 -9.5 -25 -14 0
+box 208 77 -1.5 -1 -8 3 3 9 0
+part tusk_r head -4.5 5 -9.5 -25 14 0
+box 232 77 -1.5 -1 -8 3 3 9 0
+part tusk2_l tusk_l 0 0.5 -7.5 -40 14 0
+box 16 98 -1 -1 -9 2 2 9 0
+part tusk2_r tusk_r 0 0.5 -7.5 -40 -14 0
+box 38 98 -1 -1 -9 2 2 9 0
+part leg0_l root 7 8 -10 0 0 0
+box 224 0 -3.5 -2 -3.5 7 18 7 0
+part leg0_r root -7 8 -10 0 0 0
+box 134 50 -3.5 -2 -3.5 7 18 7 0
+part leg1_l root 7 8 10 0 0 0
+box 162 50 -3.5 -2 -3.5 7 18 7 0
+part leg1_r root -7 8 10 0 0 0
+box 190 50 -3.5 -2 -3.5 7 18 7 0
+part tail body 0 -6 15 15 0 0
+box 248 50 -1 0 0 2 10 2 0
+part frost_l body 7 -11.5 -6 0 20 0
+box 104 98 -3 -0.5 -4 6 1 8 0
+part frost_r body -7 -11.5 -6 0 -20 0
+box 132 98 -3 -0.5 -4 6 1 8 0
+part saddle body 0 -14 -5 0 0 0
+box 0 50 -11.5 2.5 -7 23 9 18 0.1
+box 0 77 -6 -2 -7 12 3 18 0
+box 0 110 -6 -5 10 12 4 2 0
+part chest_l body 11.5 -6 8 0 0 0
+box 218 50 0 0 -5 5 8 10 0
+part chest_r body -11.5 -6 8 0 0 0
+box 120 77 -5 0 -5 5 8 10 0

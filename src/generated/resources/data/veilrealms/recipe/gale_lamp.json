@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","category":"building","key":{"M":{"item":"veilrealms:galestone"},"G":{"item":"veilrealms:stormglass"}},"pattern":["MGM","GMG","MGM"],"result":{"id":"veilrealms:gale_lamp","count":4}}

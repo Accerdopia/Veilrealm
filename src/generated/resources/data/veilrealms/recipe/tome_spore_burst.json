@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","category":"misc","key":{"X":{"item":"minecraft:fermented_spider_eye"},"G":{"item":"veilrealms:sporite"},"T":{"item":"veilrealms:blank_tome"}},"pattern":[" X ","GTG"," X "],"result":{"id":"veilrealms:tome_spore_burst","count":1}}

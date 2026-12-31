@@ -1,0 +1,1 @@
+{"type":"neoforge:add_spawns","biomes":"#veilrealms:has_beast/blink_gecko","spawners":{"type":"veilrealms:blink_gecko","weight":14,"minCount":2,"maxCount":3}}

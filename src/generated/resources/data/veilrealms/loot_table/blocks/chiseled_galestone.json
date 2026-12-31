@@ -1,0 +1,1 @@
+{"type":"minecraft:block","pools":[{"rolls":1,"entries":[{"type":"minecraft:item","name":"veilrealms:chiseled_galestone"}],"conditions":[{"condition":"minecraft:survives_explosion"}]}],"random_sequence":"veilrealms:blocks/chiseled_galestone"}

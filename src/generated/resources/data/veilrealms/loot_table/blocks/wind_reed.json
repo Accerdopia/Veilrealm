@@ -1,0 +1,1 @@
+{"type":"minecraft:block","pools":[{"rolls":1,"entries":[{"type":"minecraft:item","name":"veilrealms:wind_reed"}],"conditions":[{"condition":"minecraft:match_tool","predicate":{"items":"minecraft:shears"}}]}],"random_sequence":"veilrealms:blocks/wind_reed"}

@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","category":"misc","key":{"X":{"item":"minecraft:obsidian"},"G":{"item":"veilrealms:moonsilver_ingot"},"T":{"item":"veilrealms:blank_tome"}},"pattern":[" X ","GTG"," X "],"result":{"id":"veilrealms:tome_lunar_ward","count":1}}

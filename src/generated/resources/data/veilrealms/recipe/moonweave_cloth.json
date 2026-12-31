@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","category":"misc","key":{"T":{"tag":"c:strings"},"D":{"item":"veilrealms:moon_dust"},"W":{"tag":"minecraft:wool"}},"pattern":["TDT","DWD","TDT"],"result":{"id":"veilrealms:moonweave_cloth","count":2}}

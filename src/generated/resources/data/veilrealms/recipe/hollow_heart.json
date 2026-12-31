@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","category":"equipment","key":{"F":{"item":"veilrealms:moon_dust"},"G":{"item":"veilrealms:hollow_crown_shard"},"M":{"item":"veilrealms:moonsilver_block"}},"pattern":[" F ","FGF"," M "],"result":{"id":"veilrealms:hollow_heart","count":1}}

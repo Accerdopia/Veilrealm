@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","category":"equipment","key":{"M":{"item":"minecraft:diamond"},"S":{"item":"veilrealms:dragon_scale"}},"pattern":[" M ","MSM","MSM"],"result":{"id":"veilrealms:diamond_dragon_armor","count":1}}

@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","category":"equipment","key":{"I":{"item":"veilrealms:stormite"},"S":{"tag":"c:rods/wooden"}},"pattern":["II","IS"," S"],"result":{"id":"veilrealms:stormite_axe","count":1}}

@@ -1,0 +1,1 @@
+{"parent":"veilrealms:frozen_key","criteria":{"done":{"trigger":"minecraft:changed_dimension","conditions":{"to":"veilrealms:frozen"}}},"display":{"icon":{"id":"veilrealms:frostmoss"},"frame":"task","title":{"translate":"advancements.veilrealms.enter_frozen.title"},"description":{"translate":"advancements.veilrealms.enter_frozen.description"}},"requirements":[["done"]]}

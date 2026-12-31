@@ -1,0 +1,1 @@
+{"type":"neoforge:add_spawns","biomes":"#veilrealms:has_beast/frost_mammoth","spawners":{"type":"veilrealms:frost_mammoth","weight":8,"minCount":2,"maxCount":3}}

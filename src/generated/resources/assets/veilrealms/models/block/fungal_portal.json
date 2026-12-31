@@ -1,0 +1,1 @@
+{"render_type":"minecraft:translucent","textures":{"particle":"veilrealms:block/fungal_portal","portal":"veilrealms:block/fungal_portal"},"elements":[{"from":[0,0,0],"to":[16,13,16],"faces":{"up":{"texture":"#portal"},"down":{"texture":"#portal"}}}]}

@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","category":"equipment","key":{"D":{"item":"veilrealms:moon_dust"},"I":{"item":"veilrealms:moonsilver_ingot"},"S":{"tag":"c:rods/wooden"}},"pattern":[" DI"," SD","S  "],"result":{"id":"veilrealms:moonweave_staff","count":1}}

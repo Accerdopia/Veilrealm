@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","category":"misc","key":{"D":{"item":"veilrealms:moon_dust"},"F":{"item":"veilrealms:nightbloom"},"B":{"item":"minecraft:glass_bottle"}},"pattern":["DFD"," B "],"result":{"id":"veilrealms:mana_flask","count":1}}

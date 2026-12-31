@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","category":"misc","key":{"X":{"item":"minecraft:amethyst_shard"},"G":{"item":"veilrealms:frostite"},"T":{"item":"veilrealms:blank_tome"}},"pattern":[" X ","GTG"," X "],"result":{"id":"veilrealms:tome_glacial_lance","count":1}}

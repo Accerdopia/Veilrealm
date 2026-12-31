@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","category":"misc","key":{"X":{"item":"minecraft:lightning_rod"},"G":{"item":"veilrealms:stormite"},"T":{"item":"veilrealms:blank_tome"}},"pattern":[" X ","GTG"," X "],"result":{"id":"veilrealms:tome_chain_lightning","count":1}}

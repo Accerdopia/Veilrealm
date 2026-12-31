@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","category":"equipment","key":{"I":{"item":"veilrealms:frostite"},"S":{"tag":"c:rods/wooden"}},"pattern":["I","I","S"],"result":{"id":"veilrealms:frostite_sword","count":1}}

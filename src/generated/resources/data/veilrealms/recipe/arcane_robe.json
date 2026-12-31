@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","category":"equipment","key":{"C":{"item":"veilrealms:moonweave_cloth"},"D":{"item":"veilrealms:moon_dust"}},"pattern":["C C","CDC","CCC"],"result":{"id":"veilrealms:arcane_robe","count":1}}

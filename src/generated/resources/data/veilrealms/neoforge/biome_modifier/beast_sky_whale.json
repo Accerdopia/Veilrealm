@@ -1,0 +1,1 @@
+{"type":"neoforge:add_spawns","biomes":"#veilrealms:has_beast/sky_whale","spawners":{"type":"veilrealms:sky_whale","weight":4,"minCount":1,"maxCount":1}}

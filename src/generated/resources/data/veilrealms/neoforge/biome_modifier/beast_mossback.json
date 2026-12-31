@@ -1,0 +1,1 @@
+{"type":"neoforge:add_spawns","biomes":"#veilrealms:has_beast/mossback","spawners":{"type":"veilrealms:mossback","weight":8,"minCount":1,"maxCount":2}}

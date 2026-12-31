@@ -1,0 +1,56 @@
+size 128 64
+part body root 0 8.5 0 0 0 0
+box 0 0 -5 -5 -11 10 10 22 0
+box 90 0 -5.5 -5.5 -12 11 9 7 0
+part neck body 0 -2 -10 28 0 0
+box 64 0 -3 -11 -3.5 6 13 7 0
+box 8 58 -3 1 -3.6 6 5 0 0
+part head neck 0 -10 0 -28 0 0
+box 38 32 -3 -5 -6 6 6 7 0
+box 88 47 -2 -2.5 -11 4 4 5 0
+part ear_l head 3 -4 0 0 -20 20
+box 48 58 0 -1 -0.5 4 2 1 0
+part ear_r head -3 -4 0 0 20 -20
+box 58 58 -4 -1 -0.5 4 2 1 0
+part antler_l head 2 -4.5 -1 -10 0 28
+box 72 47 -1 -8 -1 2 8 2 0
+part antler_r head -2 -4.5 -1 -10 0 -28
+box 80 47 -1 -8 -1 2 8 2 0
+part antler2_l antler_l 0 -7 0 -25 0 42
+box 116 32 -1 -9 -1 2 9 2 0
+part antler2_r antler_r 0 -7 0 -25 0 -42
+box 16 47 -1 -9 -1 2 9 2 0
+part tine_l antler_l 0 -4 -0.5 55 0 0
+box 120 47 -0.5 -5 -0.5 1 5 1 0
+part tine_r antler_r 0 -4 -0.5 55 0 0
+box 124 47 -0.5 -5 -0.5 1 5 1 0
+part tine2_l antler2_l 0 -4 0 50 0 -30
+box 124 32 -0.5 -6 -0.5 1 6 1 0
+part tine2_r antler2_r 0 -4 0 50 0 30
+box 116 47 -0.5 -6 -0.5 1 6 1 0
+part tine3_l antler2_l 0 -8 0 30 0 -60
+box 0 58 -0.5 -5 -0.5 1 5 1 0
+part tine3_r antler2_r 0 -8 0 30 0 60
+box 4 58 -0.5 -5 -0.5 1 5 1 0
+part leg0_l root 3 12 -8 0 0 0
+box 100 32 -2 -2 -2 4 7 4 0
+part leg0_r root -3 12 -8 0 0 0
+box 0 47 -2 -2 -2 4 7 4 0
+part shin0_l leg0_l 0 5 0 0 0 0
+box 24 47 -1.5 0 -1.5 3 7 3 0
+part shin0_r leg0_r 0 5 0 0 0 0
+box 36 47 -1.5 0 -1.5 3 7 3 0
+part leg1_l root 3 12 8 0 0 0
+box 64 32 -2 -3 -2.5 4 8 5 0
+part leg1_r root -3 12 8 0 0 0
+box 82 32 -2 -3 -2.5 4 8 5 0
+part shin1_l leg1_l 0 5 0.5 0 0 0
+box 48 47 -1.5 0 -1.5 3 7 3 0
+part shin1_r leg1_r 0 5 0.5 0 0 0
+box 60 47 -1.5 0 -1.5 3 7 3 0
+part tail body 0 -4 11 20 0 0
+box 106 47 -1.5 0 0 3 5 2 0
+part saddle body 0 -5 0 0 0 0
+box 0 32 -5.5 -0.5 -4 11 7 8 0.2
+box 34 58 -3 -2 -4 6 2 1 0
+box 20 58 -3 -2.5 3 6 3 1 0

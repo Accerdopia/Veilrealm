@@ -1,0 +1,1 @@
+{"placement":{"type":"minecraft:random_spread","salt":350918726,"spacing":9,"separation":4,"exclusion_zone":{"other_set":"veilrealms:lairs","chunk_count":8}},"structures":[{"structure":"veilrealms:lantern_court","weight":1},{"structure":"veilrealms:pilgrim_rest","weight":1}]}

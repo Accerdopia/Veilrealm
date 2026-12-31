@@ -1,0 +1,1 @@
+{"parent":"veilrealms:moonlit_key","criteria":{"done":{"trigger":"minecraft:changed_dimension","conditions":{"to":"veilrealms:moonlit"}}},"display":{"icon":{"id":"veilrealms:lunar_grass"},"frame":"task","title":{"translate":"advancements.veilrealms.enter_moonlit.title"},"description":{"translate":"advancements.veilrealms.enter_moonlit.description"}},"requirements":[["done"]]}

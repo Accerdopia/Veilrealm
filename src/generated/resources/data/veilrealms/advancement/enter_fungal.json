@@ -1,0 +1,1 @@
+{"parent":"veilrealms:fungal_key","criteria":{"done":{"trigger":"minecraft:changed_dimension","conditions":{"to":"veilrealms:fungal"}}},"display":{"icon":{"id":"veilrealms:glowshroom"},"frame":"task","title":{"translate":"advancements.veilrealms.enter_fungal.title"},"description":{"translate":"advancements.veilrealms.enter_fungal.description"}},"requirements":[["done"]]}

@@ -1,0 +1,1 @@
+{"placement":{"type":"minecraft:random_spread","salt":510227841,"spacing":20,"separation":10,"exclusion_zone":{"other_set":"minecraft:villages","chunk_count":7}},"structures":[{"structure":"veilrealms:elder_grove","weight":1},{"structure":"veilrealms:herbalist_hut","weight":1}]}

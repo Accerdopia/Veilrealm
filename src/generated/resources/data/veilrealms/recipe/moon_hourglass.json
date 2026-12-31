@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","category":"equipment","key":{"M":{"item":"veilrealms:moonsilver_ingot"},"D":{"item":"veilrealms:moon_dust"},"G":{"item":"minecraft:glass"},"C":{"item":"veilrealms:hollow_crown_shard"}},"pattern":["MDM","GCG","MDM"],"result":{"id":"veilrealms:moon_hourglass","count":1}}

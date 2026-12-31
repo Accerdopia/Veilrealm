@@ -1,0 +1,1 @@
+{"parent":"veilrealms:void","criteria":{"done":{"trigger":"minecraft:inventory_changed","conditions":{"items":[{"items":"veilrealms:fungal_key"}]}}},"display":{"icon":{"id":"veilrealms:fungal_key"},"frame":"task","title":{"translate":"advancements.veilrealms.fungal_key.title"},"description":{"translate":"advancements.veilrealms.fungal_key.description"}},"requirements":[["done"]]}

@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","category":"equipment","key":{"G":{"item":"veilrealms:frostite"},"M":{"item":"veilrealms:moonsilver_ingot"},"W":{"item":"veilrealms:moonweave_staff"}},"pattern":[" GG","MWG"," M "],"result":{"id":"veilrealms:frostite_staff","count":1}}

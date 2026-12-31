@@ -1,0 +1,1 @@
+{"type":"neoforge:add_spawns","biomes":"#veilrealms:has_beast/penguin","spawners":{"type":"veilrealms:penguin","weight":12,"minCount":3,"maxCount":5}}

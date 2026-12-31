@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:add",
+  "argument1": { "type": "minecraft:y_clamped_gradient", "from_y": -64, "from_value": 2.1, "to_y": 320, "to_value": -3.9 },
+  "argument2": {
+    "type": "minecraft:flat_cache",
+    "argument": {
+      "type": "minecraft:cache_2d",
+      "argument": {
+        "type": "minecraft:add",
+        "argument1": { "type": "minecraft:mul", "argument1": 0.4, "argument2": { "type": "minecraft:noise", "noise": "veilrealms:moonlit_hills", "xz_scale": 1.0, "y_scale": 0.0 } },
+        "argument2": { "type": "minecraft:mul", "argument1": 1.8, "argument2": { "type": "minecraft:max", "argument1": 0.0, "argument2": { "type": "minecraft:add", "argument1": -0.3, "argument2": "veilrealms:moonlit/crags" } } }
+      }
+    }
+  }
+}

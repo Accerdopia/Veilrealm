@@ -1,0 +1,1 @@
+{"parent":"veilrealms:enter_sky","criteria":{"done":{"trigger":"minecraft:inventory_changed","conditions":{"items":[{"items":"veilrealms:skysail"}]}}},"display":{"icon":{"id":"veilrealms:skysail"},"frame":"task","title":{"translate":"advancements.veilrealms.skysail.title"},"description":{"translate":"advancements.veilrealms.skysail.description"}},"requirements":[["done"]]}

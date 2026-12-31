@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","category":"building","key":{"M":{"item":"veilrealms:sporestone"},"G":{"item":"veilrealms:cap_gills"}},"pattern":["MGM","GMG","MGM"],"result":{"id":"veilrealms:spore_lamp","count":4}}

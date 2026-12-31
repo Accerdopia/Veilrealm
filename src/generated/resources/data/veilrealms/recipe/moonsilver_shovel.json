@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","category":"equipment","key":{"I":{"item":"veilrealms:moonsilver_ingot"},"S":{"tag":"c:rods/wooden"}},"pattern":["I","S","S"],"result":{"id":"veilrealms:moonsilver_shovel","count":1}}

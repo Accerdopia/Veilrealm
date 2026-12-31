@@ -1,0 +1,9 @@
+build/
+.gradle/
+run/
+bin/
+# made by the IDE, holds paths of one computer
+.vscode/
+# finished jars belong on the Releases page; films and pictures are too large for a repository
+release/*
+!release/GUIDE_ko.md

@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","category":"equipment","key":{"C":{"item":"veilrealms:moonweave_cloth"},"S":{"tag":"c:rods/wooden"},"G":{"item":"veilrealms:stormite"}},"pattern":["CCC","S S"," G "],"result":{"id":"veilrealms:skysail","count":1}}

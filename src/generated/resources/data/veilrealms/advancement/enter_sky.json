@@ -1,0 +1,1 @@
+{"parent":"veilrealms:sky_key","criteria":{"done":{"trigger":"minecraft:changed_dimension","conditions":{"to":"veilrealms:sky"}}},"display":{"icon":{"id":"veilrealms:cloud"},"frame":"task","title":{"translate":"advancements.veilrealms.enter_sky.title"},"description":{"translate":"advancements.veilrealms.enter_sky.description"}},"requirements":[["done"]]}
