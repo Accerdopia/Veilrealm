@@ -9,7 +9,7 @@
 | Minecraft | **1.21.1** (Java Edition) |
 | Mod loader | **NeoForge 21.1.117** or a newer 21.1.x |
 | Needed on | client and server |
-| Language | English |
+| Language | English, Korean |
 
 ## What is in it
 

@@ -273,6 +273,40 @@ public class RelicTests {
         pass(t);
     }
 
+    /** The mod speaks Korean as well: nothing is missing or left over, and every text takes the same numbers and names as the English one. */
+    @GameTest(template = "empty", batch = "relics7", timeoutTicks = 100)
+    public static void koreanTexts(GameTestHelper t) {
+        var english = texts("en_us");
+        var korean = texts("ko_kr");
+        for (String key : english.keySet()) {
+            t.assertTrue(korean.containsKey(key) && !korean.get(key).isBlank(), "no Korean text for " + key);
+            t.assertTrue(slots(english.get(key)).equals(slots(korean.get(key))), key + " takes " + slots(english.get(key)) + " but in Korean " + slots(korean.get(key)));
+        }
+        for (String key : korean.keySet()) t.assertTrue(english.containsKey(key), "Korean text for something that is gone: " + key);
+        pass(t);
+    }
+
+    private static java.util.Map<String, String> texts(String language) {
+        var out = new java.util.TreeMap<String, String>();
+        try (var in = com.veilrealms.Veilrealms.class.getResourceAsStream("/assets/veilrealms/lang/" + language + ".json")) {
+            var json = com.google.gson.JsonParser.parseReader(new java.io.InputStreamReader(in, java.nio.charset.StandardCharsets.UTF_8)).getAsJsonObject();
+            json.entrySet().forEach(e -> out.put(e.getKey(), e.getValue().getAsString()));
+        } catch (java.io.IOException e) {
+            throw new java.io.UncheckedIOException(e);
+        }
+        return out;
+    }
+
+    /** Which arguments a text uses, in order of their number: "%s of %s" and "%2$s, %1$s" both use 1 and 2. */
+    private static List<String> slots(String text) {
+        var out = new java.util.ArrayList<String>();
+        var m = java.util.regex.Pattern.compile("%(?:(\\d+)\\$)?([s%])").matcher(text);
+        int next = 0;
+        while (m.find()) out.add(m.group(2).equals("%") ? "%" : m.group(1) != null ? m.group(1) : String.valueOf(++next));
+        java.util.Collections.sort(out);
+        return out;
+    }
+
     /** Every boss leaves exactly one piece of equipment, always the same, and no other boss has it. */
     @GameTest(template = "empty", batch = "relics5", timeoutTicks = 200)
     public static void bossTrophies(GameTestHelper t) {

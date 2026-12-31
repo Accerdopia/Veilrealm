@@ -1,4 +1,4 @@
-# Veilrealms 공략 (0.28.0)
+# Veilrealms 공략 (0.29.0)
 
 네 개의 다른 세계를 차례로 깨고, 스펠을 키워서, 마지막에 Astra를 쓰러뜨리는 모드예요. 1~5명이 함께 할 수 있어요.
 
@@ -268,3 +268,120 @@ Hollow King은 앞의 넷을 다 잡아야 깨어나요. 보상으로 **Blade of
 - **보스와 다시 싸우고 싶어요.** 다 쓴 제단에 Moonsilver 블록을 바쳐요.
 - **싸우다 죽었어요.** 보스는 제자리로 돌아가 체력을 회복하고 기다려요. 네 세계 모두 침대를 쓸 수 있으니, 보스 건물 앞에 침대를 놓고 우클릭해서 부활 지점을 정해 두세요.
 - **아무도 안 나와요.** 평화로움 난이도에서는 보스가 나오지 않아요.
+
+## 한국어 이름표
+
+게임 언어를 한국어로 하면 모드도 한국어로 나와요. 이 공략은 영어 이름을 쓰니, 아래 표에서 한국어 이름을 찾으세요.
+
+**세계**
+
+| 영어 | 한국어 |
+|---|---|
+| Moonlit Realm | 달빛 세계 |
+| Frozen Underworld | 얼음 세계 |
+| Sky Islands | 하늘섬 |
+| Fungal Forest | 버섯 숲 |
+
+**보스**
+
+| 영어 | 한국어 |
+|---|---|
+| Moonfang Alpha | 문팽 알파 |
+| Silk Matron | 비단 여왕 |
+| Crag Colossus | 바위 거인 |
+| Pale Seer | 창백한 예언자 |
+| The Hollow King | 할로우 킹 |
+| Icy Monkey | 얼음 원숭이 |
+| Frozen Sorcerer | 얼음 마법사 |
+| Yeti | 예티 |
+| Vech | 베크 |
+| Jenivia | 제니비아 |
+| Tornado Witch | 토네이도 마녀 |
+| Ghastanious | 가스타니우스 |
+| Dragoon | 드라군 |
+| Dark Angel | 다크 엔젤 |
+| Void | 보이드 |
+| Magician | 마술사 |
+| Shadow Shark | 그림자 상어 |
+| Hydra | 히드라 |
+| Forsaken Knight | 버림받은 기사 |
+| Pandea | 판데아 |
+| Astra | 아스트라 |
+
+**세미 보스**
+
+| 영어 | 한국어 |
+|---|---|
+| Elderthorn | 고목가시 |
+| Cinderhorn | 잿불뿔 |
+| Starless | 별 잃은 자 |
+| Lantern Keeper | 등불지기 |
+| Rimeclaw | 서리집게 |
+| Skylash | 하늘채찍 |
+| Sporemother | 포자 어미 |
+
+**열쇠와 재료**
+
+| 영어 | 한국어 |
+|---|---|
+| Moonlit Key | 달빛 열쇠 |
+| Frozen Key | 얼음 열쇠 |
+| Sky Key | 하늘 열쇠 |
+| Fungal Key | 버섯 열쇠 |
+| Astral Sigil | 별의 인장 |
+| Hollow Crown Shard | 할로우 왕관 조각 |
+| Ember Heart | 불씨 심장 |
+| Rift Core | 균열의 핵 |
+| Plague Heart | 역병 심장 |
+| Frostite | 프로스타이트 |
+| Stormite | 스토마이트 |
+| Sporite | 스포라이트 |
+| Moonsilver Ingot | 문실버 주괴 |
+| Moon Dust | 달 가루 |
+| Moonweave Staff | 달빛 지팡이 |
+| Crypt Sigil | 묘지 인장 |
+| Black Feather | 검은 깃털 |
+| Veil Map | 베일 지도 |
+
+**무기와 전리품**
+
+| 영어 | 한국어 |
+|---|---|
+| Moonfang Sabre | 문팽 세이버 |
+| Silk Rapier | 비단 레이피어 |
+| Cragbreaker | 바위 파괴자 |
+| Seer’s Orb | 예언자의 구슬 |
+| Blade of the Hollow King | 할로우 킹의 검 |
+| Frostleap Boots | 서리도약 부츠 |
+| Icy Scythe | 얼음 낫 |
+| Avalanche | 눈사태 |
+| Bloodfrost Leggings | 핏빛 서리 레깅스 |
+| Dragonfire Chestplate | 용화 흉갑 |
+| Storm Fan | 폭풍 부채 |
+| Inferno Dagger | 불지옥 단검 |
+| Tempest Edge | 폭풍의 칼날 |
+| Fallen Wings | 타락한 날개 |
+| Pocket Rift | 주머니 균열 |
+| Wild Card | 와일드 카드 |
+| Tidefang | 파도송곳니 |
+| Hydra Skull | 히드라 해골 |
+| Forsaken Greatsword | 버림받은 대검 |
+| Pandea’s Mask | 판데아의 가면 |
+| Nightwing Blade | 밤날개 검 |
+| Moon Hourglass | 달의 모래시계 |
+| Mana Flask | 마나 병 |
+| Blade of the Last Star | 마지막 별의 검 |
+
+**스펠**
+
+| 영어 | 한국어 |
+|---|---|
+| Moon Bolt | 달빛 화살 |
+| Shadow Step | 그림자 걸음 |
+| Lunar Ward | 달의 보호막 |
+| Glacial Lance | 빙하의 창 |
+| Frost Nova | 서리 폭발 |
+| Chain Lightning | 연쇄 번개 |
+| Gale Leap | 돌풍 도약 |
+| Spore Burst | 포자 폭발 |
+| Life Bloom | 생명의 꽃 |

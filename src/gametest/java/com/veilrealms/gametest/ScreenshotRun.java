@@ -35,6 +35,17 @@ import net.neoforged.neoforge.client.event.ClientTickEvent;
 /** Dev tool: with -Pshots the client opens a fresh world, photographs a list of scenes and quits. */
 @EventBusSubscriber(modid = Veilrealms.MODID, value = Dist.CLIENT)
 public final class ScreenshotRun {
+    /** What a text would be in English, so that "#button Mastery" works in every language. */
+    private static String english(net.minecraft.network.chat.Component text) {
+        if (!(text.getContents() instanceof net.minecraft.network.chat.contents.TranslatableContents t)) return null;
+        try (var in = com.veilrealms.Veilrealms.class.getResourceAsStream("/assets/veilrealms/lang/en_us.json")) {
+            var word = com.google.gson.JsonParser.parseReader(new java.io.InputStreamReader(in, java.nio.charset.StandardCharsets.UTF_8)).getAsJsonObject().get(t.getKey());
+            return word == null ? null : word.getAsString();
+        } catch (java.io.IOException e) {
+            return null;
+        }
+    }
+
     private record Scene(String name, int ticks, boolean hud, CameraType camera, List<String> commands) {}
 
     static final String IN = "execute in veilrealms:moonlit run ";
@@ -736,7 +747,7 @@ public final class ScreenshotRun {
             }
             if (c.startsWith("#button ")) {
                 String label = c.substring(8);
-                mc.execute(() -> mc.screen.children().stream().filter(w -> w instanceof net.minecraft.client.gui.components.Button b && b.getMessage().getString().equals(label)).map(w -> (net.minecraft.client.gui.components.Button) w).findFirst().orElseThrow().onPress());
+                mc.execute(() -> mc.screen.children().stream().filter(w -> w instanceof net.minecraft.client.gui.components.Button b && (b.getMessage().getString().equals(label) || label.equals(english(b.getMessage())))).map(w -> (net.minecraft.client.gui.components.Button) w).findFirst().orElseThrow().onPress());
             }
             if (c.startsWith("#boss ")) Lair.find(server, boss(c.substring(6))).pose(server);
             if (c.startsWith("#nether ")) {

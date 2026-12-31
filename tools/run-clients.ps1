@@ -1,6 +1,6 @@
 # Starts dev clients side by side and waits for them. The project must be built (gradlew classes gametestClasses prepareClientRun).
 # Usage: tools\run-clients.ps1 -Shots '^1[12]','^1[34]' -Fights '0,1','2,3'
-param([string[]]$Shots = @(), [string[]]$Fights = @(), [string[]]$Astra = @(), [int]$TimeoutSeconds = 150)
+param([string[]]$Shots = @(), [string[]]$Fights = @(), [string[]]$Astra = @(), [int]$TimeoutSeconds = 150, [string]$Language = 'en_us')
 $root = Split-Path $PSScriptRoot -Parent
 $java = Get-ChildItem "$env:USERPROFILE\.gradle\jdks" -Directory | ForEach-Object { Join-Path $_.FullName 'bin\java.exe' } | Where-Object { (Test-Path $_) -and $_ -match '-21-' } | Select-Object -First 1
 $dev = "$root\build\moddev"
@@ -18,7 +18,7 @@ foreach ($run in $runs) {
     $dir = "$root\build\clients\$($run[0])"
     New-Item -ItemType Directory -Force $dir | Out-Null
     foreach ($old in 'saves', 'out', 'logs') { if (Test-Path "$dir\$old") { Remove-Item "$dir\$old" -Recurse -Force } }
-    [IO.File]::WriteAllText("$dir\options.txt", "onboardAccessibility:false`npauseOnLostFocus:false`nrenderDistance:10`nsoundCategory_master:0.0`ntutorialStep:none`n")
+    [IO.File]::WriteAllText("$dir\options.txt", "onboardAccessibility:false`npauseOnLostFocus:false`nrenderDistance:10`nsoundCategory_master:0.0`ntutorialStep:none`nlang:$Language`n")
     $info = New-Object Diagnostics.ProcessStartInfo
     $info.FileName = $java
     $info.Arguments = "-Xmx3G $($run[1]) -cp `"$classpath`" `"@$dev\clientRunVmArgs.txt`" `"@$dev\clientRunProgramArgs.txt`" --width 1280 --height 720"
